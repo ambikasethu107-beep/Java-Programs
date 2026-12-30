@@ -12,7 +12,7 @@ public class Amstrong{
         }
         while(orginal>0){
             int digit=orginal %10;
-            sum += (int)math pow(digit,len);
+            sum += (int)math . pow(digit,len);
             orginal = orginal/10;
         }
         if(num == sum){

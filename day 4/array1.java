@@ -1,5 +1,5 @@
 import java.util.Arrays;
-public class Main {
+public class array1 {
     public static void main(String[]args){
         int[]a={91,88,67,98,76};
         Arrays.sort(a);
